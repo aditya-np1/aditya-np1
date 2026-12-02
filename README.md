@@ -57,4 +57,4 @@ When I am not optimizing architecture, I immerse myself in:
 
 * 💼 [LinkedIn](https://www.linkedin.com/in/aditya-panchal-learning100)
 * 📧 [Email Me](mailto:adityajsn1299@gmail.com)
-* 📄 [View Resume](https://drive.google.com/file/d/1hxHuLQAC1qxW2Nfq_IFlFJwlNnC2qvwO/view?usp=drive_link)
+* 📄 [View Resume](https://drive.google.com/file/d/1hxHuLQAC1qxW2Nfq_IFlFJwlNnC2qvwO/view?usp=drive_link](https://drive.google.com/file/d/14icfe4gC3ya-zXx9kFUWMuN3p4nxENr2/view?usp=sharing)
