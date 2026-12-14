@@ -4,6 +4,10 @@
 ### Full-Stack Developer · Real-World Problem Solver · Creative Technologist
 </div>
 
+### 🚀 Currently Working On
+- 🧠 **Agentic AI & LLM Workflows** — Building tool-calling agents and RAG pipelines with TypeScript & LangChain
+- 👤 **Face-Matching Extraction Pipeline** — Automated facial recognition and media indexing using InsightFace, OpenCV, and Google Drive API
+
 ![Profile Views](https://komarev.com/ghpvc/?username=aditya-np1&color=0e75b6&style=flat&label=Profile%20Views)
 
 
